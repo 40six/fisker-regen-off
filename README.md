@@ -53,6 +53,35 @@ This is the easiest way - no USB drive needed. Do it in **Park**.
 > **Open the app once after installing.** Android will not let a freshly
 > installed app auto-start at boot until you have opened it at least once.
 
+## Required: make Driftwood the home screen
+
+**This step is essential.** Fisker's launcher continuously forces regen back to
+**High**, and it will override this app and win. Regen will only stay where you
+set it once Driftwood - not Fisker's launcher - is the home screen.
+
+1. In **Driftwood**, go to **Settings -> Software** and tap **Open** on **Fisker's Launcher**.
+2. At the bottom, tap **"Make Driftwood the home screen."**
+3. If you get an error like **"Android kept the old home screen..."**, tap
+   **"Pick it myself"**, then tap **Home App** and select **Driftwood**.
+4. Go back to the home screen, then **reset the head unit**: hold the two inner
+   steering-wheel buttons until the ICC restarts.
+
+### Verify it stuck
+
+After the reset, open **Developer Tools -> Car Data (VHAL)**, filter by
+**regen**, and tap **`BUS1_VCU_REGENLVLFB`**. It should read the level you
+picked:
+
+| Value | Regen level |
+|-------|-------------|
+| `0`   | Off / Low   |
+| `1`   | Normal / Medium |
+| `2`   | High        |
+
+> Trade-off: with Driftwood as the home screen, Fisker's launcher UI (including
+> its on-screen regen/drive-mode indicator) is no longer shown. The step is
+> reversible - set Fisker's launcher back as the home screen to undo it.
+
 ## Build
 
 Standard Android/Gradle project, no AndroidX, no third-party dependencies.
