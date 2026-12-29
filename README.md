@@ -34,13 +34,24 @@ saved level a few times over ~30 s to beat the startup reset, then stops.
 - **Driftwood** installed and running, with its bridge enabled (this app talks
   to that bridge; it does nothing on its own).
 
-## Install
+## Install (from the car, via Driftwood)
 
-1. Copy `RegenOff.apk` to a USB drive.
-2. Plug it into the car and use Driftwood's **install-from-USB** feature
-   (install happens in Park).
-3. Open **Regen Off** once, tap your preferred level. That level is applied now
-   and saved as the start default.
+This is the easiest way - no USB drive needed. Do it in **Park**.
+
+1. In **Driftwood**, go to **Settings -> Software -> Developer Options** and tap **Open**.
+2. Tap **Open Developer Tools**, then scroll down to **"Install an app."**
+3. In the **Download Link** field, paste:
+   ```
+   https://github.com/40six/fisker-regen-off/releases/latest/download/RegenOff.apk
+   ```
+4. Tap **Download and install**. A download dialog appears in the top-right of
+   the screen - tap it once the download finishes.
+5. Android will ask to install the app - tap **Install**.
+6. Open **Regen Off** from Driftwood's apps screen and tap your preferred level.
+   Your choice is applied now and saved as the start default.
+
+> **Open the app once after installing.** Android will not let a freshly
+> installed app auto-start at boot until you have opened it at least once.
 
 ## Build
 
