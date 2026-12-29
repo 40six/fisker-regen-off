@@ -1,0 +1,16 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.keystore
+keystore.properties
+
+# built artifacts distributed via GitHub Releases
+RegenOff.apk
+*.idsig

@@ -1,0 +1,35 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.regenoff.app'
+    compileSdk 34
+
+    // This is a sideloaded companion app for an Android 8.1 head unit, not a
+    // Play Store app, so target the head unit's API level. Disable release lint
+    // (its only complaint is the Play-only "target API >= 33" rule).
+    lint {
+        checkReleaseBuilds false
+        disable 'ExpiredTargetSdkVersion'
+    }
+
+    defaultConfig {
+        applicationId 'com.regenoff.app'
+        minSdk 27
+        targetSdk 27
+        versionCode 1
+        versionName '1.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Regen Off</string>
+    <string name="blurb">Chooses the regenerative-braking level and re-applies it automatically every time the car starts. Your choice is applied now and saved as the start default. Requires Driftwood (its bridge on 127.0.0.1:8899). Unofficial - not affiliated with Fisker.</string>
+</resources>
